@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+# Synthetic data is fully reproducible with `python main.py --regenerate`
+data/raw/*.csv
+data/processed/*.csv
